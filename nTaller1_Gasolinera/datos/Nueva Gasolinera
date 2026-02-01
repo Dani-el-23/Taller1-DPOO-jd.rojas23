@@ -1,0 +1,13 @@
+tipo:corriente:3000:13.0
+tipo:Petroleo:2000:5.0
+tipo:Ultra:10000:20.0
+tipo:aceite:10:4.0
+surtidor:Mark:corriente:0.0:Petroleo:0.0:Ultra:0.0:aceite:0.0
+surtidor:John:corriente:0.0:Petroleo:0.0:Ultra:0.0:aceite:0.0
+surtidor:Sam:corriente:0.0:Petroleo:0.0:Ultra:0.0:aceite:0.0
+surtidor:Mark:corriente:2.0:Petroleo:0.0:Ultra:0.0:aceite:0.0
+empleado:John:0
+empleado:Mark:6000
+empleado:Jack:0
+empleado:Sam:0
+empleado:Julian:0
